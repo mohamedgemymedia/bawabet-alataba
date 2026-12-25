@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>فن — بوابة العتبة</title>
+    <link>https://mohamedgemymedia.github.io/bawabet-alataba/sections/art.html</link>
+    <atom:link href="https://mohamedgemymedia.github.io/bawabet-alataba/feeds/art.xml" rel="self" type="application/rss+xml" />
+    <description>أخبار الفن والثقافة والمهرجانات والنجوم.</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Fri, 25 Dec 2026 14:34:00 +0200</lastBuildDate>
+    <generator>mansheet</generator>
+    <item>
+      <title>دار الأوبرا تفتح العام الجديد بباليه «كسارة البندق» على المسرح الكبير</title>
+      <link>https://mohamedgemymedia.github.io/bawabet-alataba/articles/opera-nutcracker-christmas.html</link>
+      <guid isPermaLink="true">https://mohamedgemymedia.github.io/bawabet-alataba/articles/opera-nutcracker-christmas.html</guid>
+      <description>دار الأوبرا المصرية انطلقت بعروض باليه «كسارة البندق» لفرقة باليه أوبرا القاهرة بمصاحبة أوركسترا أوبرا القاهرة، وسط حضور جماهيري كبير ولافتة «كامل العدد».</description>
+      <category>فن</category>
+      <pubDate>Fri, 25 Dec 2026 14:34:00 +0200</pubDate>
+    </item>
+  </channel>
+</rss>

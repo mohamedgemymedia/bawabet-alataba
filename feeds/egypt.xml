@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>أخبار مصر — بوابة العتبة</title>
+    <link>https://mohamedgemymedia.github.io/bawabet-alataba/sections/egypt.html</link>
+    <atom:link href="https://mohamedgemymedia.github.io/bawabet-alataba/feeds/egypt.xml" rel="self" type="application/rss+xml" />
+    <description>قرارات الحكومة والبرلمان والتعليم والنقل والخدمات في مصر.</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Fri, 25 Dec 2026 14:32:00 +0200</lastBuildDate>
+    <generator>mansheet</generator>
+    <item>
+      <title>مجلس الوزراء: صندوق مصر السيادي وجهاز مستقبل مصر ينفذان المشروعات ذات الأولوية</title>
+      <link>https://mohamedgemymedia.github.io/bawabet-alataba/articles/cabinet-sovereign-fund-projects.html</link>
+      <guid isPermaLink="true">https://mohamedgemymedia.github.io/bawabet-alataba/articles/cabinet-sovereign-fund-projects.html</guid>
+      <description>المتحدث باسم مجلس الوزراء قال إن البرنامج الوطني للتحول الاقتصادي ٢٠٢٧-٢٠٣٠ يستهدف تعظيم المشاركة في مشروعات التنمية، وإن الكيانين مملوكان بالكامل للدولة.</description>
+      <category>أخبار مصر</category>
+      <pubDate>Fri, 25 Dec 2026 14:32:00 +0200</pubDate>
+    </item>
+  </channel>
+</rss>
