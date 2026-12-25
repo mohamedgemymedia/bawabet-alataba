@@ -503,3 +503,45 @@ button{font-family:inherit}
 .archive-row .ar-sec{font-size:11px;font-weight:800;color:#CE1126;background:rgba(206,17,38,.1);padding:3px 9px;border-radius:999px;white-space:nowrap}
 .archive-row h3{margin:0;font-size:15px;font-weight:800;line-height:1.45}
 @media(max-width:560px){.archive-row{grid-template-columns:auto 1fr;gap:8px}.archive-row .ar-sec{display:none}.archive-row h3{font-size:14px}}
+
+/* ===== بادج الهوية فوق صورة الغلاف (HTML مش محروق في الصورة) ===== */
+.card .thumb::after,
+.hero-img::after{
+  content:"بوابة العتبة";
+  position:absolute;
+  top:9px;
+  inset-inline-end:9px;
+  padding:4px 9px;
+  padding-inline-start:24px;
+  border-radius:999px;
+  background-color:rgba(11,27,51,.82);
+  background-image:url('../brand/ataba_1_mark.svg');
+  background-repeat:no-repeat;
+  background-position:6px center;
+  background-size:13px 13px;
+  color:#fff;
+  font-size:10px;
+  font-weight:800;
+  line-height:1.25;
+  white-space:nowrap;
+  max-width:calc(100% - 18px);
+  overflow:hidden;
+  text-overflow:ellipsis;
+  box-shadow:0 4px 12px rgba(0,0,0,.18);
+  -webkit-backdrop-filter:blur(6px);
+  backdrop-filter:blur(6px);
+  pointer-events:none;
+  z-index:2;
+}
+.hero-img::after{
+  top:14px;
+  inset-inline-end:14px;
+  font-size:12.5px;
+  padding:6px 13px;
+  padding-inline-start:31px;
+  background-size:17px 17px;
+  background-position:8px center;
+}
+.hero-side .thumb::after,
+.mini-grid .thumb::after{ font-size:9px; padding:3px 7px; padding-inline-start:21px; background-size:11px 11px; background-position:5px center; }
+@media(max-width:520px){ .hero-img::after{ font-size:11px; padding:5px 11px; padding-inline-start:27px; background-size:15px 15px; } }
